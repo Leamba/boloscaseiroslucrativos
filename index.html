@@ -1,0 +1,808 @@
+<html lang="pt-PT"><style id="videoRecorder-egmenneb">
+            ._ext_highlight {
+                outline: 3px solid rgba(255, 0, 0, 0.5);
+                outline-offset: -3px;
+                transition: all 0.1s ease;
+                z-index: 2147483647;
+            }
+            ._ext__floating_popup {
+                position: fixed;
+                top: 80px;
+                right: 30px;
+            
+                background-color: #333;
+                color: #fff;
+                text-align: center;
+                border-radius: 2px;
+                margin: auto;
+                height: 30px;
+                white-space: nowrap;
+                padding: 8px;
+                z-index: 2147483647;
+            }
+            
+            ._ext__floating_popup > button {
+                margin-left: 5px;
+                color: black;
+                background-color: white;
+                border: 2px solid #e7e7e7;
+                cursor: pointer;
+            }
+        </style><style id="countdown-egmenneb">
+        .countdown-egmenneb-button {
+            background: 0 0;
+            border: none;
+            box-sizing: border-box;
+            color: #ffffff;
+            cursor: pointer;
+            display: block;
+            font-family: 'Open-Sans';
+            font-size: 12px;
+            height: auto;
+            line-height: 1;
+            margin: 0 auto;
+            padding: 0 12px;
+        }
+        .countdown-egmenneb-button:focus {
+            background: 0 0;
+        }
+        .countdown-egmenneb-button:hover {
+            background: 0 0;
+        }
+        .countdown-egmenneb {
+            background: rgba(59, 59, 59, 0.8);
+            border-radius: 4px;
+            color: #ffffff;
+            left: 50%;
+            padding: 14px 14px 10px;
+            position: fixed;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 110000;
+        }
+        .countdown-egmenneb.capture-delayed {
+            left: 50px;
+            top: 50px;
+            transform: translate(0, 0);
+        }
+        .countdown-egmenneb-content {
+            height: 120px;
+            position: relative;
+            width: 120px;
+        }
+        .countdown-egmenneb-progress {
+            height: 100%;
+            left: 0;
+            position: absolute;
+            top: 0;
+            width: 100%;
+        }
+        .countdown-egmenneb-progress svg {
+            display: block;
+            height: 100%;
+            width: 100%;
+        }
+        .countdown-egmenneb-sep {
+            background: #758386;
+            height: 1px;
+            margin: 7px 0;
+        }
+        .countdown-egmenneb-cancel .nsc-button {
+            color: #ffffff;
+            display: block;
+            font-size: 14px;
+            padding: 0 3px;
+            text-align: center;
+            width: 100%;
+        }
+        </style><head><style id="videoRecorder-egmenneb">
+            ._ext_highlight {
+                outline: 3px solid rgba(255, 0, 0, 0.5);
+                outline-offset: -3px;
+                transition: all 0.1s ease;
+                z-index: 2147483647;
+            }
+            ._ext__floating_popup {
+                position: fixed;
+                top: 80px;
+                right: 30px;
+            
+                background-color: #333;
+                color: #fff;
+                text-align: center;
+                border-radius: 2px;
+                margin: auto;
+                height: 30px;
+                white-space: nowrap;
+                padding: 8px;
+                z-index: 2147483647;
+            }
+            
+            ._ext__floating_popup > button {
+                margin-left: 5px;
+                color: black;
+                background-color: white;
+                border: 2px solid #e7e7e7;
+                cursor: pointer;
+            }
+        </style><style id="countdown-egmenneb">
+        .countdown-egmenneb-button {
+            background: 0 0;
+            border: none;
+            box-sizing: border-box;
+            color: #ffffff;
+            cursor: pointer;
+            display: block;
+            font-family: 'Open-Sans';
+            font-size: 12px;
+            height: auto;
+            line-height: 1;
+            margin: 0 auto;
+            padding: 0 12px;
+        }
+        .countdown-egmenneb-button:focus {
+            background: 0 0;
+        }
+        .countdown-egmenneb-button:hover {
+            background: 0 0;
+        }
+        .countdown-egmenneb {
+            background: rgba(59, 59, 59, 0.8);
+            border-radius: 4px;
+            color: #ffffff;
+            left: 50%;
+            padding: 14px 14px 10px;
+            position: fixed;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 110000;
+        }
+        .countdown-egmenneb.capture-delayed {
+            left: 50px;
+            top: 50px;
+            transform: translate(0, 0);
+        }
+        .countdown-egmenneb-content {
+            height: 120px;
+            position: relative;
+            width: 120px;
+        }
+        .countdown-egmenneb-progress {
+            height: 100%;
+            left: 0;
+            position: absolute;
+            top: 0;
+            width: 100%;
+        }
+        .countdown-egmenneb-progress svg {
+            display: block;
+            height: 100%;
+            width: 100%;
+        }
+        .countdown-egmenneb-sep {
+            background: #758386;
+            height: 1px;
+            margin: 7px 0;
+        }
+        .countdown-egmenneb-cancel .nsc-button {
+            color: #ffffff;
+            display: block;
+            font-size: 14px;
+            padding: 0 3px;
+            text-align: center;
+            width: 100%;
+        }
+        </style>
+	<meta charset="UTF-8">
+		<title>bolos caseiros</title>
+<meta name="robots" content="max-image-preview:large">
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<script src="https://connect.facebook.net/signals/config/1145177584381067?v=2.9.243&amp;r=stable&amp;domain=app.copyei.com&amp;hme=fdfab1132115f4ac7aabc9fd7eee63947594f6e6f1735b47a225dd71217525d3&amp;ex_m=89%2C147%2C127%2C18%2C65%2C66%2C120%2C61%2C41%2C121%2C70%2C60%2C134%2C78%2C13%2C88%2C26%2C115%2C108%2C68%2C71%2C114%2C131%2C97%2C136%2C7%2C3%2C4%2C6%2C5%2C2%2C79%2C87%2C137%2C214%2C158%2C55%2C216%2C217%2C48%2C173%2C25%2C67%2C222%2C221%2C161%2C28%2C54%2C8%2C57%2C83%2C84%2C85%2C90%2C111%2C27%2C24%2C113%2C110%2C109%2C128%2C69%2C130%2C129%2C43%2C53%2C105%2C12%2C133%2C38%2C203%2C205%2C168%2C21%2C22%2C23%2C15%2C16%2C37%2C33%2C35%2C34%2C74%2C80%2C82%2C95%2C119%2C122%2C39%2C96%2C19%2C17%2C101%2C62%2C31%2C124%2C123%2C125%2C116%2C20%2C30%2C52%2C94%2C132%2C63%2C14%2C126%2C29%2C183%2C154%2C275%2C201%2C145%2C186%2C179%2C155%2C92%2C112%2C73%2C103%2C47%2C40%2C102%2C107%2C51%2C58%2C42%2C98%2C46%2C49%2C45%2C86%2C135%2C0%2C106%2C11%2C104%2C9%2C1%2C50%2C81%2C56%2C59%2C100%2C77%2C76%2C44%2C117%2C75%2C72%2C64%2C99%2C91%2C36%2C118%2C32%2C93%2C10%2C138" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script type="application/javascript" id="pys-version-script">console.log('PixelYourSite Free version 11.1.3');</script>
+<link rel="alternate" type="application/rss+xml" title=" » Feed" href="https://comunidademnd.com/feed/">
+<link rel="alternate" type="application/rss+xml" title=" » Feed de comentários" href="https://comunidademnd.com/comments/feed/">
+<script>
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/comunidademnd.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.3"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+</script>
+<style id="wp-emoji-styles-inline-css">
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel="stylesheet" id="hello-elementor-css" href="https://comunidademnd.com/wp-content/themes/hello-elementor/style.min.css?ver=2.8.1" media="all">
+<link rel="stylesheet" id="hello-elementor-theme-style-css" href="https://comunidademnd.com/wp-content/themes/hello-elementor/theme.min.css?ver=2.8.1" media="all">
+<link rel="stylesheet" id="elementor-frontend-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="elementor-post-7-css" href="https://comunidademnd.com/wp-content/uploads/elementor/css/post-7.css?ver=1764184884" media="all">
+<link rel="stylesheet" id="elementor-icons-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.35.0" media="all">
+<link rel="stylesheet" id="widget-spacer-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="widget-text-editor-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/css/widget-text-editor.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="widget-video-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/css/widget-video.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="e-animation-fadeInUp-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInUp.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="widget-image-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="e-animation-fadeInRight-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInRight.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="widget-image-box-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/css/widget-image-box.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="widget-icon-list-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="swiper-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5" media="all">
+<link rel="stylesheet" id="e-swiper-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="widget-image-carousel-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="e-animation-bounceIn-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/lib/animations/styles/bounceIn.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="widget-heading-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="widget-toggle-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/css/widget-toggle.min.css?ver=3.27.5" media="all">
+<link rel="stylesheet" id="elementor-post-6195-css" href="https://comunidademnd.com/wp-content/uploads/elementor/css/post-6195.css?ver=1764197662" media="all">
+<link rel="stylesheet" id="google-fonts-1-css" href="https://fonts.googleapis.com/css?family=Montserrat%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CPoppins%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CInter%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CAnybody%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&amp;display=swap&amp;ver=6.8.3" media="all">
+<link rel="stylesheet" id="elementor-icons-shared-0-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.15.3" media="all">
+<link rel="stylesheet" id="elementor-icons-fa-solid-css" href="https://comunidademnd.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=5.15.3" media="all">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin=""><script src="https://comunidademnd.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script src="https://comunidademnd.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script src="https://comunidademnd.com/wp-content/plugins/pixelyoursite/dist/scripts/jquery.bind-first-0.2.3.min.js?ver=6.8.3" id="jquery-bind-first-js"></script>
+<script src="https://comunidademnd.com/wp-content/plugins/pixelyoursite/dist/scripts/js.cookie-2.1.3.min.js?ver=2.1.3" id="js-cookie-pys-js"></script>
+<script src="https://comunidademnd.com/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1" id="js-tld-js"></script>
+<script id="pys-js-extra">
+var pysOptions = {"staticEvents":[],"dynamicEvents":[],"triggerEvents":[],"triggerEventTypes":[],"debug":"","siteUrl":"https:\/\/comunidademnd.com","ajaxUrl":"https:\/\/comunidademnd.com\/wp-admin\/admin-ajax.php","ajax_event":"ef5cbbbea6","enable_remove_download_url_param":"1","cookie_duration":"7","last_visit_duration":"60","enable_success_send_form":"","ajaxForServerEvent":"1","ajaxForServerStaticEvent":"1","useSendBeacon":"1","send_external_id":"1","external_id_expire":"180","track_cookie_for_subdomains":"1","google_consent_mode":"1","gdpr":{"ajax_enabled":false,"all_disabled_by_api":false,"facebook_disabled_by_api":false,"analytics_disabled_by_api":false,"google_ads_disabled_by_api":false,"pinterest_disabled_by_api":false,"bing_disabled_by_api":false,"externalID_disabled_by_api":false,"facebook_prior_consent_enabled":true,"analytics_prior_consent_enabled":true,"google_ads_prior_consent_enabled":null,"pinterest_prior_consent_enabled":true,"bing_prior_consent_enabled":true,"cookiebot_integration_enabled":false,"cookiebot_facebook_consent_category":"marketing","cookiebot_analytics_consent_category":"statistics","cookiebot_tiktok_consent_category":"marketing","cookiebot_google_ads_consent_category":"marketing","cookiebot_pinterest_consent_category":"marketing","cookiebot_bing_consent_category":"marketing","consent_magic_integration_enabled":false,"real_cookie_banner_integration_enabled":false,"cookie_notice_integration_enabled":false,"cookie_law_info_integration_enabled":false,"analytics_storage":{"enabled":true,"value":"granted","filter":false},"ad_storage":{"enabled":true,"value":"granted","filter":false},"ad_user_data":{"enabled":true,"value":"granted","filter":false},"ad_personalization":{"enabled":true,"value":"granted","filter":false}},"cookie":{"disabled_all_cookie":false,"disabled_start_session_cookie":false,"disabled_advanced_form_data_cookie":false,"disabled_landing_page_cookie":false,"disabled_first_visit_cookie":false,"disabled_trafficsource_cookie":false,"disabled_utmTerms_cookie":false,"disabled_utmId_cookie":false},"tracking_analytics":{"TrafficSource":"planejamentodeaulabncc.com","TrafficLanding":"undefined","TrafficUtms":[],"TrafficUtmsId":[]},"GATags":{"ga_datalayer_type":"default","ga_datalayer_name":"dataLayerPYS"},"woo":{"enabled":false},"edd":{"enabled":false},"cache_bypass":"1764261353"};
+</script>
+<script src="https://comunidademnd.com/wp-content/plugins/pixelyoursite/dist/scripts/public.js?ver=11.1.3" id="pys-js"></script>
+<link rel="https://api.w.org/" href="https://comunidademnd.com/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://comunidademnd.com/wp-json/wp/v2/pages/6195"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://comunidademnd.com/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 6.8.3">
+<link rel="canonical" href="https://comunidademnd.com/bolos-caseiros/">
+<link rel="shortlink" href="https://comunidademnd.com/?p=6195">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://comunidademnd.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcomunidademnd.com%2Fbolos-caseiros%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://comunidademnd.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcomunidademnd.com%2Fbolos-caseiros%2F&amp;format=xml">
+<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids="" async="" defer=""></script><meta name="generator" content="Elementor 3.27.5; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<script type="application/javascript" id="pys-config-warning-script">console.warn('PixelYourSite: no pixel configured.');</script>
+			<meta name="theme-color" content="#000000">
+			<link rel="icon" href="https://comunidademnd.com/wp-content/uploads/2023/02/logo-512-x-512-px-150x150.png" sizes="32x32">
+<link rel="icon" href="https://comunidademnd.com/wp-content/uploads/2023/02/logo-512-x-512-px-300x300.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://comunidademnd.com/wp-content/uploads/2023/02/logo-512-x-512-px-300x300.png">
+<meta name="msapplication-TileImage" content="https://comunidademnd.com/wp-content/uploads/2023/02/logo-512-x-512-px-300x300.png">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><style>
+        .editor-configs-menu {
+            position: fixed;
+            top: 20px; 
+            left: 20px;
+            width: 250px;
+            z-index: 999999999999 !important;
+        }
+
+        .editor-config-header {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .editor-config-header h3 {
+            margin: 0;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        .editor-config-body {
+            padding: 10px;
+        }
+
+        .editor-config-item {
+            margin-bottom: 10px;
+        }
+
+        .editor-config-item button {
+            width: 100%;
+            padding: 10px;
+            background-color: #0152aa;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        .editor-config-item button:hover {
+            background-color: #0068d7;
+        }
+    </style><script src="https://comunidademnd.com/wp-includes/js/wp-emoji-release.min.js?ver=6.8.3" defer=""></script><style>
+        .editor-configs-menu {
+            position: fixed;
+            top: 20px; 
+            left: 20px;
+            width: 250px;
+            z-index: 999999999999 !important;
+        }
+
+        .editor-config-header {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .editor-config-header h3 {
+            margin: 0;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        .editor-config-body {
+            padding: 10px;
+        }
+
+        .editor-config-item {
+            margin-bottom: 10px;
+        }
+
+        .editor-config-item button {
+            width: 100%;
+            padding: 10px;
+            background-color: #0152aa;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        .editor-config-item button:hover {
+            background-color: #0068d7;
+        }
+    </style><script src="https://comunidademnd.com/wp-includes/js/wp-emoji-release.min.js?ver=6.8.3" defer=""></script><script pixel-script="">
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window,document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1145177584381067'); 
+      fbq('track', 'PageView');
+    </script></head>
+<body class="wp-singular page-template page-template-elementor_canvas page page-id-6195 wp-custom-logo wp-theme-hello-elementor elementor-default elementor-template-canvas elementor-kit-7 elementor-page elementor-page-6195 e--ua-blink e--ua-chrome e--ua-webkit" data-elementor-device-mode="desktop"><noscript pixel-script="">
+      <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1145177584381067&ev=PageView&noscript=1"/>
+    </noscript>
+			<div data-elementor-type="wp-page" data-elementor-id="6195" class="elementor elementor-6195" data-elementor-post-type="page">
+				<div class="elementor-element elementor-element-40e1b16b e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="40e1b16b" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}" style="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-32723555 elementor-widget elementor-widget-spacer" data-id="32723555" data-element_type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-63c72bb0 e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="63c72bb0" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}" style="">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-72bc8221 e-flex e-con-boxed e-con e-child" data-id="72bc8221" data-element_type="container">
+					<div class="e-con-inner">
+				
+				</div>
+				
+				</div>
+				<div class="elementor-element elementor-element-6921165c elementor-widget__width-initial elementor-widget elementor-widget-video" data-id="6921165c" data-element_type="widget" data-settings="{&quot;youtube_url&quot;:&quot;https:\/\/youtu.be\/W3_yeRMabEM?si=oPLgOesksGEm2-Os&quot;,&quot;show_image_overlay&quot;:&quot;yes&quot;,&quot;image_overlay&quot;:{&quot;url&quot;:&quot;https:\/\/comunidademnd.com\/wp-content\/uploads\/2024\/11\/02-Bolos-caseiros-lucrativos.webp&quot;,&quot;id&quot;:&quot;5459&quot;,&quot;size&quot;:&quot;&quot;},&quot;video_type&quot;:&quot;youtube&quot;}" data-widget_type="video.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-wrapper elementor-open-inline">
+			<div class="elementor-video"></div>				<div class="elementor-custom-embed-image-overlay" style="background-image: url(https://comunidademnd.com/wp-content/uploads/2024/11/02-Bolos-caseiros-lucrativos.webp);" data-background-element-id="71850">
+																<div class="elementor-custom-embed-play" role="button" aria-label="Reproduzir vídeo" tabindex="0">
+							<i aria-hidden="true" class="fas fa-play"></i>						</div>
+									</div>
+					</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-e9f07d1 elementor-align-justify elementor-widget__width-initial animated-slow elementor-widget elementor-widget-button animated fadeInUp" data-id="e9f07d1" data-element_type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;}" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="https://pay.kiwify.com.br/YGoP9gt?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=" target="_self" style="color: rgb(250, 0, 0); background-color: rgb(7, 213, 151);">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">QUERO MEU GUIA AGORA</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-29e95fa3 elementor-widget__width-initial animated-slow elementor-widget elementor-widget-image" data-id="29e95fa3" data-element_type="widget" data-settings="{&quot;_animation&quot;:&quot;none&quot;}" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img fetchpriority="high" decoding="async" width="800" height="86" src="https://comunidademnd.com/wp-content/uploads/2024/11/03-Bolos-caseiros-lucrativos-1024x110.webp" class="attachment-large size-large wp-image-5460" alt="" srcset="https://comunidademnd.com/wp-content/uploads/2024/11/03-Bolos-caseiros-lucrativos-1024x110.webp 1024w, https://comunidademnd.com/wp-content/uploads/2024/11/03-Bolos-caseiros-lucrativos-300x32.webp 300w, https://comunidademnd.com/wp-content/uploads/2024/11/03-Bolos-caseiros-lucrativos-768x82.webp 768w, https://comunidademnd.com/wp-content/uploads/2024/11/03-Bolos-caseiros-lucrativos.webp 1147w" sizes="(max-width: 800px) 100vw, 800px">															</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-6092a15b e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="6092a15b" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}" style="">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-69e836c3 e-flex e-con-boxed e-con e-child" data-id="69e836c3" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-6689ce1b elementor-widget__width-initial animated-slow elementor-widget elementor-widget-image animated fadeInRight" data-id="6689ce1b" data-element_type="widget" data-settings="{&quot;_animation_mobile&quot;:&quot;fadeInUp&quot;,&quot;_animation&quot;:&quot;fadeInRight&quot;,&quot;_animation_delay&quot;:100}" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" width="800" height="871" src="https://comunidademnd.com/wp-content/uploads/2024/11/04-Bolos-caseiros-lucrativos-940x1024.webp" class="attachment-large size-large wp-image-5462" alt="" srcset="https://comunidademnd.com/wp-content/uploads/2024/11/04-Bolos-caseiros-lucrativos-940x1024.webp 940w, https://comunidademnd.com/wp-content/uploads/2024/11/04-Bolos-caseiros-lucrativos-275x300.webp 275w, https://comunidademnd.com/wp-content/uploads/2024/11/04-Bolos-caseiros-lucrativos-768x837.webp 768w, https://comunidademnd.com/wp-content/uploads/2024/11/04-Bolos-caseiros-lucrativos-1409x1536.webp 1409w, https://comunidademnd.com/wp-content/uploads/2024/11/04-Bolos-caseiros-lucrativos.webp 1860w" sizes="(max-width: 800px) 100vw, 800px">															</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-2f8892a7 e-flex e-con-boxed e-con e-child" data-id="2f8892a7" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-14753d38 elementor-widget-mobile__width-inherit elementor-widget elementor-widget-image-box" data-id="14753d38" data-element_type="widget" data-widget_type="image-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">O que você vai aprender</h3><p class="elementor-image-box-description">Descubra as habilidades e conhecimentos necessários para transformar sua paixão por bolos em um empreendimento lucrativo e de sucesso.</p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-193a2c0a elementor-widget__width-initial elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="193a2c0a" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text" spellcheck="true" data-medium-editor-element="true" role="textbox" aria-multiline="true" data-medium-editor-editor-index="1" medium-editor-index="bcfcbacc-91d0-cd06-2b93-cedd763838f1">- Técnicas essenciais de confeitaria para criar bolos deliciosos e visualmente atraentes.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text" spellcheck="true" data-medium-editor-element="true" role="textbox" aria-multiline="true" data-medium-editor-editor-index="1" medium-editor-index="be9b9a92-dc3c-ee46-5585-f63960977b71">- Como precificar seus produtos de forma competitiva e justa.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text" spellcheck="true" data-medium-editor-element="true" role="textbox" aria-multiline="true" data-medium-editor-editor-index="1" medium-editor-index="a1edd921-95a4-18d1-6f58-e249c6899724">- Dicas para otimizar sua produção e melhorar a eficiência no dia a dia do seu negócio.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text" spellcheck="true" data-medium-editor-element="true" role="textbox" aria-multiline="true" data-medium-editor-editor-index="1" medium-editor-index="7247b77f-5f0c-5f0b-c2c1-a0bf7af5c562">- Estratégias de marketing e venda para promover e expandir seu negócio de bolos.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text" spellcheck="true" data-medium-editor-element="true" role="textbox" aria-multiline="true" data-medium-editor-editor-index="1" medium-editor-index="e0d9be40-9040-eee1-820f-3e4261ca8c74">- 20 Receitas deliciosas dos bolos caseiros mais procurados no Brasil.</span>
+									</li>
+						</ul>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-5ff5ec6 elementor-align-justify elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-hidden-mobile elementor-widget elementor-widget-button" data-id="5ff5ec6" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="https://pay.kiwify.com.br/YGoP9gt?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=" target="_self" style="color: rgb(255, 255, 255); background-image: none; background-color: rgb(7, 213, 151);">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">QUERO APRENDER A VENDER</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-7d8207f3 e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="7d8207f3" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}" style="">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-463c9178 e-flex e-con-boxed e-con e-child" data-id="463c9178" data-element_type="container">
+					<div class="e-con-inner">
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-6aed8afa e-flex e-con-boxed e-con e-child" data-id="6aed8afa" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-5095566c elementor-widget elementor-widget-image-box" data-id="5095566c" data-element_type="widget" data-widget_type="image-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">QUEM PRECISA DESSE GUIA?</h3><p class="elementor-image-box-description">Este guia é essencial para qualquer pessoa que deseja transformar sua paixão por fazer bolos em um negócio lucrativo, desde iniciantes até confeiteiros experientes que buscam expandir seu mercado.</p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-242cbe02 elementor-widget__width-initial elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="242cbe02" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text" spellcheck="true" data-medium-editor-element="true" role="textbox" aria-multiline="true" data-medium-editor-editor-index="1" medium-editor-index="0afb5dfb-d9a7-9a66-7a39-92849c326eb4">-&gt; Pessoas apaixonadas por confeitaria que desejam transformar sua paixão em um negócio lucrativo.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text" spellcheck="true" data-medium-editor-element="true" role="textbox" aria-multiline="true" data-medium-editor-editor-index="1" medium-editor-index="9baa70f8-b629-89c2-4334-461b0da7e31e">-&gt; Empreendedores que buscam uma nova oportunidade de negócio no ramo de alimentos.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text" spellcheck="true" data-medium-editor-element="true" role="textbox" aria-multiline="true" data-medium-editor-editor-index="1" medium-editor-index="99f77e82-c1a5-994d-b9ed-da68cbe6303c">-&gt; Apaixonados por bolos que querem aprender técnicas e estratégias para profissionalizar sua produção.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text" spellcheck="true" data-medium-editor-element="true" role="textbox" aria-multiline="true" data-medium-editor-editor-index="1" medium-editor-index="da819167-157b-24a5-f8c7-87c2edd186e7">-&gt; Donas de casa ou pessoas que já fazem bolos como hobby e querem expandir para um público maior.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text" spellcheck="true" data-medium-editor-element="true" role="textbox" aria-multiline="true" data-medium-editor-editor-index="1" medium-editor-index="8c04d89f-c101-91de-7fd4-44ac6d21de17">-&gt; Indivíduos que procuram um guia prático e detalhado para iniciar e gerenciar um negócio de bolos de sucesso.</span>
+									</li>
+						</ul>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-539ff5a6 elementor-align-justify elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-button" data-id="539ff5a6" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="https://pay.kiwify.com.br/YGoP9gt?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=" target="_self" style="color: rgb(255, 255, 255); background-image: none; background-color: rgb(7, 213, 151);">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">QUERO APRENDER A VENDER</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-1a4aedb4 e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="1a4aedb4" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-40002b6e e-flex e-con-boxed e-con e-child" data-id="40002b6e" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-57a265b6 garantia elementor-widget-mobile__width-initial animated-slow elementor-widget elementor-widget-image animated fadeInUp" data-id="57a265b6" data-element_type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;}" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" width="995" height="341" src="https://comunidademnd.com/wp-content/uploads/2024/11/06-Bolos-caseiros-lucrativos.webp" class="attachment-full size-full wp-image-5464" alt="" srcset="https://comunidademnd.com/wp-content/uploads/2024/11/06-Bolos-caseiros-lucrativos.webp 995w, https://comunidademnd.com/wp-content/uploads/2024/11/06-Bolos-caseiros-lucrativos-300x103.webp 300w, https://comunidademnd.com/wp-content/uploads/2024/11/06-Bolos-caseiros-lucrativos-768x263.webp 768w" sizes="(max-width: 995px) 100vw, 995px">															</div>
+				</div>
+				<div class="elementor-element elementor-element-1f4b44ca elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel e-widget-swiper" data-id="1f4b44ca" data-element_type="widget" data-settings="{&quot;slides_to_show&quot;:&quot;3&quot;,&quot;slides_to_show_mobile&quot;:&quot;1&quot;,&quot;navigation&quot;:&quot;both&quot;,&quot;infinite&quot;:&quot;yes&quot;,&quot;speed&quot;:500,&quot;image_spacing_custom&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:20,&quot;sizes&quot;:[]},&quot;image_spacing_custom_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="image-carousel.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-image-carousel-wrapper swiper swiper-initialized swiper-horizontal swiper-pointer-events" role="region" aria-roledescription="carousel" aria-label="Carrossel de imagens" dir="ltr">
+			<div class="elementor-image-carousel swiper-wrapper" aria-live="polite" id="swiper-wrapper-0dffd67afe599dca" style="transform: translate3d(-1120px, 0px, 0px); transition-duration: 0ms;"><div class="swiper-slide swiper-slide-duplicate" role="group" aria-roledescription="slide" aria-label="9 / 11" data-swiper-slide-index="8" aria-hidden="true" inert="" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/15-Bolos-caseiros-lucrativos-690x1024.webp" alt="15-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide swiper-slide-duplicate" role="group" aria-roledescription="slide" aria-label="10 / 11" data-swiper-slide-index="9" aria-hidden="true" inert="" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/16-Bolos-caseiros-lucrativos-576x1024.webp" alt="16-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide swiper-slide-duplicate swiper-slide-prev" role="group" aria-roledescription="slide" aria-label="11 / 11" data-swiper-slide-index="10" aria-hidden="true" inert="" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/17-Bolos-caseiros-lucrativos-576x1024.webp" alt="17-Bolos-caseiros-lucrativos.webp"></figure></div>
+								<div class="swiper-slide swiper-slide-active" role="group" aria-roledescription="slide" aria-label="1 / 11" data-swiper-slide-index="0" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/07-Bolos-caseiros-lucrativos-576x1024.webp" alt="07-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide swiper-slide-next" role="group" aria-roledescription="slide" aria-label="2 / 11" data-swiper-slide-index="1" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/08-Bolos-caseiros-lucrativos-690x1024.webp" alt="08-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 / 11" data-swiper-slide-index="2" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/09-Bolos-caseiros-lucrativos-576x1024.webp" alt="09-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 / 11" data-swiper-slide-index="3" aria-hidden="true" inert="" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/10-Bolos-caseiros-lucrativos-576x1024.webp" alt="10-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 / 11" data-swiper-slide-index="4" aria-hidden="true" inert="" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/11-Bolos-caseiros-lucrativos-576x1024.webp" alt="11-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 / 11" data-swiper-slide-index="5" aria-hidden="true" inert="" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/12-Bolos-caseiros-lucrativos-690x1024.webp" alt="12-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 / 11" data-swiper-slide-index="6" aria-hidden="true" inert="" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/13-Bolos-caseiros-lucrativos-576x1024.webp" alt="13-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 / 11" data-swiper-slide-index="7" aria-hidden="true" inert="" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/14-Bolos-caseiros-lucrativos-576x1024.webp" alt="14-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="9 / 11" data-swiper-slide-index="8" aria-hidden="true" inert="" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/15-Bolos-caseiros-lucrativos-690x1024.webp" alt="15-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="10 / 11" data-swiper-slide-index="9" aria-hidden="true" inert="" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/16-Bolos-caseiros-lucrativos-576x1024.webp" alt="16-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide swiper-slide-duplicate-prev" role="group" aria-roledescription="slide" aria-label="11 / 11" data-swiper-slide-index="10" aria-hidden="true" inert="" style="width: 353.333px; margin-right: 20px;"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/17-Bolos-caseiros-lucrativos-576x1024.webp" alt="17-Bolos-caseiros-lucrativos.webp"></figure></div>			<div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-active" role="group" aria-roledescription="slide" aria-label="1 / 11" data-swiper-slide-index="0" style="width: 353.333px; margin-right: 20px;" aria-hidden="true" inert=""><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/07-Bolos-caseiros-lucrativos-576x1024.webp" alt="07-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-next" role="group" aria-roledescription="slide" aria-label="2 / 11" data-swiper-slide-index="1" style="width: 353.333px; margin-right: 20px;" aria-hidden="true" inert=""><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/08-Bolos-caseiros-lucrativos-690x1024.webp" alt="08-Bolos-caseiros-lucrativos.webp"></figure></div><div class="swiper-slide swiper-slide-duplicate" role="group" aria-roledescription="slide" aria-label="3 / 11" data-swiper-slide-index="2" style="width: 353.333px; margin-right: 20px;" aria-hidden="true" inert=""><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="https://comunidademnd.com/wp-content/uploads/2024/11/09-Bolos-caseiros-lucrativos-576x1024.webp" alt="09-Bolos-caseiros-lucrativos.webp"></figure></div></div>
+												<div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0" aria-label="Previous slide" aria-controls="swiper-wrapper-0dffd67afe599dca">
+						<svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42" fill="none"><path d="M21 3.9375C17.6254 3.9375 14.3265 4.9382 11.5206 6.81305C8.71467 8.6879 6.52773 11.3527 5.23631 14.4705C3.94489 17.5882 3.60699 21.0189 4.26535 24.3287C4.92371 27.6385 6.54876 30.6788 8.93499 33.065C11.3212 35.4512 14.3615 37.0763 17.6713 37.7346C20.9811 38.393 24.4118 38.0551 27.5295 36.7637C30.6473 35.4723 33.3121 33.2853 35.187 30.4794C37.0618 27.6735 38.0625 24.3746 38.0625 21C38.0577 16.4762 36.2585 12.1391 33.0597 8.94027C29.8609 5.74146 25.5238 3.94228 21 3.9375ZM21 35.4375C18.1445 35.4375 15.3532 34.5908 12.979 33.0043C10.6047 31.4179 8.75423 29.1631 7.66149 26.525C6.56875 23.8869 6.28284 20.984 6.83991 18.1834C7.39699 15.3828 8.77203 12.8103 10.7911 10.7911C12.8103 8.77203 15.3828 7.39699 18.1834 6.83991C20.984 6.28284 23.8869 6.56875 26.525 7.66149C29.1631 8.75423 31.4179 10.6047 33.0043 12.979C34.5908 15.3532 35.4375 18.1445 35.4375 21C35.4332 24.8277 33.9107 28.4974 31.2041 31.2041C28.4974 33.9107 24.8277 35.4332 21 35.4375ZM24.5536 15.3661L18.918 21L24.5536 26.6339C24.6755 26.7558 24.7723 26.9006 24.8383 27.0599C24.9043 27.2193 24.9382 27.39 24.9382 27.5625C24.9382 27.735 24.9043 27.9057 24.8383 28.0651C24.7723 28.2244 24.6755 28.3692 24.5536 28.4911C24.4317 28.613 24.2869 28.7098 24.1276 28.7758C23.9682 28.8418 23.7975 28.8757 23.625 28.8757C23.4525 28.8757 23.2818 28.8418 23.1224 28.7758C22.9631 28.7098 22.8183 28.613 22.6964 28.4911L16.1339 21.9286C16.0119 21.8067 15.9151 21.6619 15.849 21.5026C15.783 21.3433 15.749 21.1725 15.749 21C15.749 20.8275 15.783 20.6567 15.849 20.4974C15.9151 20.3381 16.0119 20.1933 16.1339 20.0714L22.6964 13.5089C22.8183 13.387 22.9631 13.2902 23.1224 13.2242C23.2818 13.1582 23.4525 13.1243 23.625 13.1243C23.7975 13.1243 23.9682 13.1582 24.1276 13.2242C24.2869 13.2902 24.4317 13.387 24.5536 13.5089C24.6755 13.6309 24.7723 13.7756 24.8383 13.9349C24.9043 14.0943 24.9382 14.265 24.9382 14.4375C24.9382 14.61 24.9043 14.7807 24.8383 14.9401C24.7723 15.0994 24.6755 15.2441 24.5536 15.3661Z" fill="#93CEFF"></path></svg>					</div>
+					<div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0" aria-label="Next slide" aria-controls="swiper-wrapper-0dffd67afe599dca">
+						<svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42" fill="none"><path d="M21 3.9375C24.3746 3.9375 27.6735 4.9382 30.4794 6.81305C33.2853 8.6879 35.4723 11.3527 36.7637 14.4705C38.0551 17.5882 38.393 21.0189 37.7346 24.3287C37.0763 27.6385 35.4512 30.6788 33.065 33.065C30.6788 35.4512 27.6385 37.0763 24.3287 37.7346C21.0189 38.393 17.5882 38.0551 14.4705 36.7637C11.3527 35.4723 8.68789 33.2853 6.81304 30.4794C4.93819 27.6735 3.93749 24.3746 3.93749 21C3.94227 16.4762 5.74146 12.1391 8.94026 8.94027C12.1391 5.74146 16.4762 3.94228 21 3.9375ZM21 35.4375C23.8555 35.4375 26.6468 34.5908 29.021 33.0043C31.3953 31.4179 33.2458 29.1631 34.3385 26.525C35.4312 23.8869 35.7172 20.984 35.1601 18.1834C34.603 15.3828 33.228 12.8103 31.2088 10.7911C29.1897 8.77203 26.6172 7.39699 23.8166 6.83991C21.016 6.28284 18.1131 6.56875 15.475 7.66149C12.8369 8.75423 10.5821 10.6047 8.99565 12.979C7.40924 15.3532 6.56249 18.1445 6.56249 21C6.56684 24.8277 8.08932 28.4974 10.7959 31.2041C13.5026 33.9107 17.1723 35.4332 21 35.4375ZM17.4464 15.3661L23.0819 21L17.4464 26.6339C17.3245 26.7558 17.2277 26.9006 17.1617 27.0599C17.0957 27.2193 17.0618 27.39 17.0618 27.5625C17.0618 27.735 17.0957 27.9057 17.1617 28.0651C17.2277 28.2244 17.3245 28.3692 17.4464 28.4911C17.5683 28.613 17.7131 28.7098 17.8724 28.7758C18.0318 28.8418 18.2025 28.8757 18.375 28.8757C18.5474 28.8757 18.7182 28.8418 18.8775 28.7758C19.0369 28.7098 19.1816 28.613 19.3036 28.4911L25.8661 21.9286C25.9881 21.8067 26.0849 21.6619 26.151 21.5026C26.217 21.3433 26.251 21.1725 26.251 21C26.251 20.8275 26.217 20.6567 26.151 20.4974C26.0849 20.3381 25.9881 20.1933 25.8661 20.0714L19.3036 13.5089C19.1816 13.387 19.0369 13.2902 18.8775 13.2242C18.7182 13.1582 18.5474 13.1243 18.375 13.1243C18.2025 13.1243 18.0318 13.1582 17.8724 13.2242C17.7131 13.2902 17.5683 13.387 17.4464 13.5089C17.3245 13.6309 17.2277 13.7756 17.1617 13.9349C17.0957 14.0943 17.0618 14.265 17.0618 14.4375C17.0618 14.61 17.0957 14.7807 17.1617 14.9401C17.2277 15.0994 17.3245 15.2441 17.4464 15.3661Z" fill="#93CEFF"></path></svg>					</div>
+									<div class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal"><span class="swiper-pagination-bullet swiper-pagination-bullet-active" role="button" data-bullet-index="0" aria-label="Go to slide 1" aria-current="true"></span><span class="swiper-pagination-bullet" role="button" data-bullet-index="1" aria-label="Go to slide 2"></span><span class="swiper-pagination-bullet" role="button" data-bullet-index="2" aria-label="Go to slide 3"></span><span class="swiper-pagination-bullet" role="button" data-bullet-index="3" aria-label="Go to slide 4"></span><span class="swiper-pagination-bullet" role="button" data-bullet-index="4" aria-label="Go to slide 5"></span><span class="swiper-pagination-bullet" role="button" data-bullet-index="5" aria-label="Go to slide 6"></span><span class="swiper-pagination-bullet" role="button" data-bullet-index="6" aria-label="Go to slide 7"></span><span class="swiper-pagination-bullet" role="button" data-bullet-index="7" aria-label="Go to slide 8"></span><span class="swiper-pagination-bullet" role="button" data-bullet-index="8" aria-label="Go to slide 9"></span><span class="swiper-pagination-bullet" role="button" data-bullet-index="9" aria-label="Go to slide 10"></span><span class="swiper-pagination-bullet" role="button" data-bullet-index="10" aria-label="Go to slide 11"></span></div>
+									<span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span><span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+						</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-3cdfef5f e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="3cdfef5f" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}" style="">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-5deb0d9d e-flex e-con-boxed e-con e-child" data-id="5deb0d9d" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation_mobile&quot;:&quot;fadeInUp&quot;}" style="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-649b5184 garantia elementor-widget elementor-widget-image" data-id="649b5184" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="800" height="277" src="https://comunidademnd.com/wp-content/uploads/2024/11/19-Bolos-caseiros-lucrativos-scaled-1-1024x355.webp" class="attachment-large size-large wp-image-5476" alt="" srcset="https://comunidademnd.com/wp-content/uploads/2024/11/19-Bolos-caseiros-lucrativos-scaled-1-1024x355.webp 1024w, https://comunidademnd.com/wp-content/uploads/2024/11/19-Bolos-caseiros-lucrativos-scaled-1-300x104.webp 300w, https://comunidademnd.com/wp-content/uploads/2024/11/19-Bolos-caseiros-lucrativos-scaled-1-768x266.webp 768w, https://comunidademnd.com/wp-content/uploads/2024/11/19-Bolos-caseiros-lucrativos-scaled-1-1536x532.webp 1536w, https://comunidademnd.com/wp-content/uploads/2024/11/19-Bolos-caseiros-lucrativos-scaled-1-2048x710.webp 2048w" sizes="(max-width: 800px) 100vw, 800px">															</div>
+				</div>
+				<div class="elementor-element elementor-element-59931897 elementor-widget elementor-widget-image-box" data-id="59931897" data-element_type="widget" data-widget_type="image-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">oferta especial</h3><p class="elementor-image-box-description">Essa promoção encerra em pouco tempo!</p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-19bec014 elementor-widget elementor-widget-image" data-id="19bec014" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="300" height="120" src="https://comunidademnd.com/wp-content/uploads/2024/11/Contagem-regressiva.gif" class="attachment-large size-large wp-image-4841" alt="">															</div>
+				</div>
+				
+				</div>
+				<div class="elementor-element elementor-element-8c83902 elementor-align-justify elementor-widget__width-initial elementor-widget elementor-widget-button" data-id="8c83902" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="https://pay.kiwify.com.br/YGoP9gt?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=" target="_self" style="color: rgb(3, 13, 28); background-color: rgb(7, 213, 151);">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">QUERO MEU GUIA AGORA</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-4802ccc1 elementor-widget elementor-widget-image" data-id="4802ccc1" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="1147" height="123" src="https://comunidademnd.com/wp-content/uploads/2024/11/03-Bolos-caseiros-lucrativos.webp" class="attachment-full size-full wp-image-5460" alt="" srcset="https://comunidademnd.com/wp-content/uploads/2024/11/03-Bolos-caseiros-lucrativos.webp 1147w, https://comunidademnd.com/wp-content/uploads/2024/11/03-Bolos-caseiros-lucrativos-300x32.webp 300w, https://comunidademnd.com/wp-content/uploads/2024/11/03-Bolos-caseiros-lucrativos-1024x110.webp 1024w, https://comunidademnd.com/wp-content/uploads/2024/11/03-Bolos-caseiros-lucrativos-768x82.webp 768w" sizes="(max-width: 1147px) 100vw, 1147px">															</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-28eddb88 e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="28eddb88" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}" style="">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-5d88afa4 e-con-full e-flex e-con e-child" data-id="5d88afa4" data-element_type="container">
+				<div class="elementor-element elementor-element-514321a8 elementor-widget__width-initial garantia animated-slow elementor-widget elementor-widget-image animated bounceIn" data-id="514321a8" data-element_type="widget" data-settings="{&quot;_animation&quot;:&quot;bounceIn&quot;}" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="853" height="1006" src="https://comunidademnd.com/wp-content/uploads/2024/11/20-Bolos-caseiros-lucrativos.webp" class="attachment-full size-full wp-image-5478" alt="" srcset="https://comunidademnd.com/wp-content/uploads/2024/11/20-Bolos-caseiros-lucrativos.webp 853w, https://comunidademnd.com/wp-content/uploads/2024/11/20-Bolos-caseiros-lucrativos-254x300.webp 254w, https://comunidademnd.com/wp-content/uploads/2024/11/20-Bolos-caseiros-lucrativos-768x906.webp 768w" sizes="(max-width: 853px) 100vw, 853px">															</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-e6ebcea e-flex e-con-boxed e-con e-child" data-id="e6ebcea" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-46e215c1 elementor-widget__width-initial elementor-widget elementor-widget-image-box" data-id="46e215c1" data-element_type="widget" data-widget_type="image-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">VOCÊ ESTÁ SEGURO, FIQUE TRANQUILO!</h3><p class="elementor-image-box-description">GARANTIA DE 7 DIAS: Sua satisfação é nossa prioridade! Experimente o nosso  método sem nenhum risco. Se por qualquer motivo você não ficar totalmente satisfeito (a) nos primeiros 7 dias, oferecemos reembolso total, sem questionamentos. É a nossa promessa de qualidade e confiança para você!</p></div></div>				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-63268d2a elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="63268d2a" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}" style="">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-538568d2" data-id="538568d2" data-element_type="column" data-settings="{&quot;animation&quot;:&quot;none&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-54569a58 elementor-widget elementor-widget-heading" data-id="54569a58" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">DÚVIDAS FREQUENTES</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-75d2faf8 elementor-widget elementor-widget-toggle" data-id="75d2faf8" data-element_type="widget" data-widget_type="toggle.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-toggle">
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1971" class="elementor-tab-title" data-tab="1" role="button" aria-controls="elementor-tab-content-1971" aria-expanded="false" style="">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0" href="https://app.copyei.com/api/editor/bboloscaseiroslucrativos/?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=">O que é isso tudo?</a>
+					</div>
+					<div id="elementor-tab-content-1971" class="elementor-tab-content elementor-clearfix" data-tab="1" role="region" aria-labelledby="elementor-tab-title-1971"><div class="elementor-accordion-item"><div id="elementor-tab-content-2041" class="elementor-tab-content elementor-clearfix elementor-active" role="tabpanel" data-tab="1" aria-labelledby="elementor-tab-title-2041"><p class="">É um conteúdo completo que vai te proporcionar uma transformação pessoal, sobre o assunto abordado nessa página. Além disso poderá aplicar tudo o que vamos te ensinar nesse guia prático.</p></div></div></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1972" class="elementor-tab-title" data-tab="2" role="button" aria-controls="elementor-tab-content-1972" aria-expanded="false" style="">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0" href="https://app.copyei.com/api/editor/bboloscaseiroslucrativos/?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=">Como eu vou receber esse guia?</a>
+					</div>
+					<div id="elementor-tab-content-1972" class="elementor-tab-content elementor-clearfix" data-tab="2" role="region" aria-labelledby="elementor-tab-title-1972"><div class="elementor-accordion-item"><div id="elementor-tab-content-2042" class="elementor-tab-content elementor-clearfix elementor-active" role="tabpanel" data-tab="2" aria-labelledby="elementor-tab-title-2042"><p class="">Você terá acesso ao seu material direto no seu e-mail. O acesso é imediato logo após a confirmação do pagamento. Se pagar no Boleto pode levar até 3 dias úteis para a compensação, por isso o ideal é que você pague com cartão ou Pix, podendo baixar o seu material na mesma hora.</p></div></div></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1973" class="elementor-tab-title" data-tab="3" role="button" aria-controls="elementor-tab-content-1973" aria-expanded="false" style="">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0" href="https://app.copyei.com/api/editor/bboloscaseiroslucrativos/?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=">Em quanto tempo vou ter resultados com o que vou aprender nesse programa?</a>
+					</div>
+					<div id="elementor-tab-content-1973" class="elementor-tab-content elementor-clearfix" data-tab="3" role="region" aria-labelledby="elementor-tab-title-1973"><div class="elementor-accordion-item"><div id="elementor-tab-content-2043" class="elementor-tab-content elementor-clearfix elementor-active" role="tabpanel" data-tab="3" aria-labelledby="elementor-tab-title-2043"><p class="">Você pode começar a ver os resultados no aprendizado com extrema rapidez … Em alguns dias depois de começar. Quanto mais você fizer disso parte de sua rotina diária, mais rápido você vai obter os resultados que deseja.</p></div></div></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1974" class="elementor-tab-title" data-tab="4" role="button" aria-controls="elementor-tab-content-1974" aria-expanded="false" style="">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0" href="https://app.copyei.com/api/editor/bboloscaseiroslucrativos/?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=">Existe alguma garantia que o programa funciona?</a>
+					</div>
+					<div id="elementor-tab-content-1974" class="elementor-tab-content elementor-clearfix" data-tab="4" role="region" aria-labelledby="elementor-tab-title-1974"><p class="">Sim… Você terá 7 dias para testar o conteúdo, caso ele não sirva para você, nós faremos a devolução do seu investimento!</p></div>
+				</div>
+								</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+		<div class="elementor-element elementor-element-7afb725d e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="7afb725d" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+					</div>
+				</div>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-9e558fe elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="9e558fe" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}" style="">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-1a9aa754" data-id="1a9aa754" data-element_type="column">
+			<div class="elementor-widget-wrap">
+							</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-1fb3b259" data-id="1fb3b259" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-1e492b61" data-id="1e492b61" data-element_type="column">
+			<div class="elementor-widget-wrap">
+							</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-7f5861e9 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="7f5861e9" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}" style="">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-2eb0841" data-id="2eb0841" data-element_type="column">
+			<div class="elementor-widget-wrap">
+							</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-7fc2d50c" data-id="7fc2d50c" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-1a8ca58e" data-id="1a8ca58e" data-element_type="column">
+			<div class="elementor-widget-wrap">
+							</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-609a1fec elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="609a1fec" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-14a8b54e" data-id="14a8b54e" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-77f2a0b elementor-widget elementor-widget-spacer" data-id="77f2a0b" data-element_type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-7364ee34 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="7364ee34" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+						</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-148a66d8 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="148a66d8" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+						</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-5595fcc3 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="5595fcc3" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+						</div>
+		</section>
+				</div>
+		<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/hello-elementor\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<script>
+				const lazyloadRunObserver = () => {
+					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+						entries.forEach( ( entry ) => {
+							if ( entry.isIntersecting ) {
+								let lazyloadBackground = entry.target;
+								if( lazyloadBackground ) {
+									lazyloadBackground.classList.add( 'e-lazyloaded' );
+								}
+								lazyloadBackgroundObserver.unobserve( entry.target );
+							}
+						});
+					}, { rootMargin: '200px 0px 200px 0px' } );
+					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+						lazyloadBackgroundObserver.observe( lazyloadBackground );
+					} );
+				};
+				const events = [
+					'DOMContentLoaded',
+					'elementor/lazyload/observe',
+				];
+				events.forEach( ( event ) => {
+					document.addEventListener( event, lazyloadRunObserver );
+				} );
+			</script>
+			<script src="https://comunidademnd.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.min.js?ver=1.0.0" id="hello-theme-frontend-js"></script>
+<script src="https://comunidademnd.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5" id="swiper-js"></script>
+<script src="https://comunidademnd.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.27.3" id="elementor-pro-webpack-runtime-js"></script>
+<script src="https://comunidademnd.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.27.5" id="elementor-webpack-runtime-js"></script>
+<script src="https://comunidademnd.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.27.5" id="elementor-frontend-modules-js"></script>
+<script src="https://comunidademnd.com/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" id="wp-hooks-js"></script>
+<script src="https://comunidademnd.com/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6" id="wp-i18n-js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+</script>
+<script id="elementor-pro-frontend-js-before">
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/comunidademnd.com\/wp-admin\/admin-ajax.php","nonce":"0606b1dfc1","urls":{"assets":"https:\/\/comunidademnd.com\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/comunidademnd.com\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"pt_PT","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/comunidademnd.com\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+</script>
+<script src="https://comunidademnd.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.27.3" id="elementor-pro-frontend-js"></script>
+<script src="https://comunidademnd.com/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Partilhar no Facebook","shareOnTwitter":"Partilhar no Twitter","pinIt":"Fix\u00e1-lo","download":"Download","downloadImage":"Descarregar Imagem","fullscreen":"\u00c9cr\u00e3 Inteiro","zoom":"Zoom","share":"Partilhar","playVideo":"Reproduzir v\u00eddeo","previous":"Anterior","next":"Seguinte","close":"Fechar","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile ao alto","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile ao baixo","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Port\u00e1til","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"3.27.5","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"container":true,"e_swiper_latest":true,"e_onboarding":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"home_screen":true,"landing-pages":true,"nested-elements":true,"editor_v2":true,"link-in-bio":true,"floating-buttons":true},"urls":{"assets":"https:\/\/comunidademnd.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/comunidademnd.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/comunidademnd.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"b825625e4d"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":6195,"title":"bolos%20caseiros","excerpt":"","featuredImage":false}};
+</script>
+<script src="https://comunidademnd.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.27.5" id="elementor-frontend-js"></script><span id="elementor-device-mode" class="elementor-screen-only"></span><span id="elementor-device-mode" class="elementor-screen-only"></span>
+<script src="https://comunidademnd.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.27.3" id="pro-elements-handlers-js"></script><svg style="display: none;" class="e-font-icon-svg-symbols"></svg><svg style="display: none;" class="e-font-icon-svg-symbols"></svg>
+
+<div id="booster_root"></div><div class="region-selector-container" style="position: fixed; top: 0px; left: 0px; width: 100vw; height: 100vh; z-index: 2147483645; display: none;"></div>
+<iframe id="dl-egmenneb" src="https://app.copyei.com/api/api/site/bboloscaseiroslucrativos/chrome-extension://egmennebgadmncfjafcemlecimkepcle/html/downloading.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=" style="display: none;"></iframe><iframe id="dl-rec-egmenneb" src="https://app.copyei.com/api/api/site/bboloscaseiroslucrativos/chrome-extension://egmennebgadmncfjafcemlecimkepcle/html/recording.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=" allow="camera *; microphone *; display-capture *" style="display: none;"></iframe><div id="booster_root"></div><div class="region-selector-container" style="position: fixed; top: 0px; left: 0px; width: 100vw; height: 100vh; z-index: 2147483645; display: none;"></div></body><iframe id="dl-egmenneb" src="https://app.copyei.com/api/api/site/bboloscaseiroslucrativos/chrome-extension://egmennebgadmncfjafcemlecimkepcle/html/downloading.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=" style="display: none;"></iframe><iframe id="dl-rec-egmenneb" src="https://app.copyei.com/api/api/site/bboloscaseiroslucrativos/chrome-extension://egmennebgadmncfjafcemlecimkepcle/html/recording.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=" allow="camera *; microphone *; display-capture *" style="display: none;"></iframe></html>
